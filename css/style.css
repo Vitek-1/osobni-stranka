@@ -1,6 +1,6 @@
 :root {
   --bg-header: rgb(160, 78, 5);
-  --bg-atribut: rgb(71, 34, 1);
+  --bg-atribut-skipl: rgb(71, 34, 1);
   --text-atribut: rgb(10, 125, 223);
   --bg-border: rgb(255, 0, 0);
   --bg-surface: rgb(255, 255, 255);
@@ -39,11 +39,12 @@ a {
 }
 
 a:hover {
-  background-color: var(--bg-atribut);
+  background-color: var(--bg-atribut-skipl);
 }
 
 h1 {
   font-size: 3rem;
+  margin: 0;
 }
 
 h2 {
@@ -105,6 +106,24 @@ main {
 
 #projekty .card {
   margin: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -50rem;
+  left: 1rem;
+  background-color: var(--bg-atribut-skipl);
+  color: var(--bg-surface);
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+  left: 1rem;
+  outline: 0.125rem solid var(--bg-surface);
+  outline-offset: 0;
 }
 
 table {
