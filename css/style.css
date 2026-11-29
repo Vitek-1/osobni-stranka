@@ -146,15 +146,41 @@ footer {
 }
 
 @media (min-width: 40em) {
-  /* TODO */
+  main {
+    padding-inline: 2.5rem;
+  }
+
+  .menu ul {
+    flex-direction: row;
+  }
+
+  #projekty {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  main {
+    padding-inline: 10rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  #projekty {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  main {
+    padding-inline: 15rem;
+  }
+
+  .card {
+    padding: 1.75rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
