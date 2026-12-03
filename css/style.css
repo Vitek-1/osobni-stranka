@@ -22,6 +22,7 @@ body {
   margin: 0;
   background-color: var(--bg-surface);
   color: var(--text-color);
+  font-family: system-ui, sans-serif;
   font-size: 1rem;
   overflow-wrap: anywhere;
   line-height: 1.5;
@@ -378,6 +379,59 @@ footer {
   }
 }
 
+
 @media (forced-colors: active) {
-  /* TODO */
+  body {
+    background: Canvas;
+    color: CanvasText;
+  }
+
+  a,
+  button,
+  .skip-link {
+    color: ButtonText;
+    background: ButtonFace;
+    border: 0.125rem solid ButtonText;
+    transition: none;
+  }
+
+  a {
+    forced-color-adjust: none;
+  }
+
+  a:hover,
+  button:hover,
+  .skip-link:hover {
+    color: HighlightText;
+    background: Highlight;
+    border-color: ButtonText;
+    outline: none;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 0.125rem solid Highlight;
+  }
+
+  .card {
+    background: Canvas;
+    color: CanvasText;
+    border: 0.125rem solid CanvasText;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  th,
+  td {
+    background: Canvas;
+    color: CanvasText;
+    border: 0.125rem solid CanvasText;
+  }
+
+  .skip-link:focus,
+  .skip-link:focus-visible {
+    border: 0.125rem solid ButtonText;
+    outline: 0.125rem solid Highlight;
+  }
 }
