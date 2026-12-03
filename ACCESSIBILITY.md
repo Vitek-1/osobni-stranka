@@ -21,11 +21,11 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nastavení | Co jsem při emulaci viděl | V pořádku |
 | --- | --- | --- |
-| prefers-color-scheme: dark | TODO | TODO |
-| prefers-contrast: more | TODO | TODO |
-| prefers-reduced-motion: reduce | TODO | TODO |
-| prefers-reduced-transparency: reduce | TODO | TODO |
-| forced-colors: active | TODO | TODO |
+| prefers-color-scheme: dark | Přepnutí do tmavých barev jak pozadí tak i karty | Ano |
+| prefers-contrast: more | Černobílý kontrast, podtržené odkazy, tlusté rámečky, bez přechodů/obrázků | Ano |
+| prefers-reduced-motion: reduce | Karta se neposouvá, vypnuté přechody a plynulé rolování | Ano |
+| prefers-reduced-transparency: reduce | Zrušené rozostření a plná neprůhledná barva karet | Ano |
+| forced-colors: active | Systémové barvy, zvýraznění při hover/focus, tlusté okraje, bez stínů | Ano |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
