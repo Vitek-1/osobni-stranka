@@ -8,7 +8,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
 | Lighthouse (Accessibility) | 45 95 96 91 | 100 100 100 91 |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
+| WAVE (Errors a Contrast Errors) | 9,4 | 10 |
 | Test klávesnicí | TODO | TODO |
 
 ## Nalezené problémy a jejich opravy
@@ -19,6 +19,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | Moc velké obrázky | Lighthouse | `f11d39e` | 1.4.5 |
 | Málo kontrastní barva | Lighthouse | `337af17` | 1.4.3 |
 | Chybějící profilový obrázek | Lighthouse | `043e513` | - |
+| Malý kontrast skip-link tlačítka | WAVE |  | 1.4.5 |
 
 ## Test media rules
 
