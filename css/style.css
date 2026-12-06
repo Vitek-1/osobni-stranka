@@ -1,6 +1,6 @@
 :root {
   --bg-header: rgb(245, 130, 32);
-  --bg-atribut-skipl: rgb(185, 88, 8);
+  --bg-atribut-skipl: rgb(82, 37, 0);
   --bg-border: rgb(0, 0, 0);
   --bg-surface: rgb(235, 235, 235);
   --bg-card: rgb(250, 250, 250);
@@ -260,6 +260,10 @@ footer {
     --bg-table: rgb(68, 68, 68);
     --text-color: rgb(255, 255, 255);
     --bg-footer: rgb(185, 93, 14);
+  }
+
+  .skip-link {
+    color: var(--text-color);
   }
 }
 
