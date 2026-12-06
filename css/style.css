@@ -7,6 +7,7 @@
   --bg-table: rgb(199, 199, 199);
   --text-color: rgb(20, 20, 20);
   --bg-footer: rgb(245, 130, 32);
+  --text-odkaz: rgb(0, 17, 255);
 }
 
 * {
@@ -56,7 +57,12 @@ h1 {
 }
 
 h2 {
-  font-size: 1.75rem;
+  font-size: 2rem;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.5rem;
   line-height: 1.3;
 }
 
@@ -147,6 +153,11 @@ main {
   p {
     margin-bottom: 0;
   }
+
+  a {
+    color: var(--text-odkaz);
+    text-decoration: underline;
+  }
 }
 
 .skip-link {
@@ -169,13 +180,16 @@ main {
 
 table {
   width: 100%;
+  max-width: auto;
+  table-layout: fixed;
   border-collapse: collapse;
   background-color: var(--bg-surface);
-  margin-bottom: 1rem;
+  margin: 0 auto 1rem;
 }
 
 caption {
-  text-align: left;
+  font-size: 1.5rem;
+  text-align: center;
   font-weight: bold;
   margin-bottom: 0.5rem;
 }
@@ -190,6 +204,10 @@ td {
 
 th {
   background-color: var(--bg-table);
+}
+
+li {
+  font-size: 1.2rem;
 }
 
 header {
@@ -260,6 +278,7 @@ footer {
     --bg-table: rgb(68, 68, 68);
     --text-color: rgb(255, 255, 255);
     --bg-footer: rgb(185, 93, 14);
+    --text-odkaz: rgb(173, 196, 255);
   }
 
   .skip-link {
@@ -277,6 +296,7 @@ footer {
     --bg-header: rgb(255, 255, 255);
     --bg-footer: rgb(255, 255, 255);
     --bg-border: rgb(255, 0, 0);
+    --text-odkaz: rgb(0, 17, 255);
   }
 
   a,
@@ -322,6 +342,7 @@ footer {
     --bg-header: rgb(0, 0, 0);
     --bg-footer: rgb(0, 0, 0);
     --bg-border: rgb(255, 0, 0);
+    --text-odkaz: rgb(255, 255, 255);
   }
 
   .skip-link,
@@ -401,6 +422,15 @@ footer {
 
   a {
     forced-color-adjust: none;
+  }
+
+  #kontakt a {
+    color: ButtonText;
+  }
+
+  #kontakt a:hover {
+    color: HighlightText;
+    background-color: Highlight;
   }
 
   a:hover,
