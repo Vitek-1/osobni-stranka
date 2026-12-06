@@ -100,19 +100,19 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 3.1.1 | Language of Page | A | TODO | TODO |
-| 3.1.2 | Language of Parts | AA | TODO | TODO |
-| 3.2.1 | On Focus | A | TODO | TODO |
-| 3.2.2 | On Input | A | TODO | TODO |
-| 3.2.3 | Consistent Navigation | AA | TODO | TODO |
-| 3.2.4 | Consistent Identification | AA | TODO | TODO |
-| 3.2.6 | Consistent Help (nové) | A | TODO | TODO |
-| 3.3.1 | Error Identification | A | TODO | TODO |
-| 3.3.2 | Labels or Instructions | A | TODO | TODO |
-| 3.3.3 | Error Suggestion | AA | TODO | TODO |
-| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | TODO | TODO |
-| 3.3.7 | Redundant Entry (nové) | A | TODO | TODO |
-| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | TODO | TODO |
+| 3.1.1 | Language of Page | A | Splněno | Kořenový prvek `<html>` má atribut `lang="cs"`. |
+| 3.1.2 | Language of Parts | AA | Splněno | Cizí názvy projektů a technologií jsou součástí českého textu a nemění jazyk celé stránky. |
+| 3.2.1 | On Focus | A | Splněno | Získání fokusu pouze zvýrazní prvek nebo zobrazí skip-link; nepřesměrovává ani nemění obsah. |
+| 3.2.2 | On Input | A | Nevztahuje se | Stránka neobsahuje vstupní formulářová pole ani ovládací prvky měnící kontext. |
+| 3.2.3 | Consistent Navigation | AA | Splněno | Navigace je na stránce jediná a její pořadí i názvy sekcí se nemění. |
+| 3.2.4 | Consistent Identification | AA | Splněno | Sekce a jejich kotvy jsou označeny stejně v navigaci i nadpisech. |
+| 3.2.6 | Consistent Help (nové) | A | Nevztahuje se | Stránka nenabízí mechanismy nápovědy ani kontaktní formulář. |
+| 3.3.1 | Error Identification | A | Nevztahuje se | Stránka nemá formuláře ani uživatelský vstup, u kterého by vznikaly validační chyby. |
+| 3.3.2 | Labels or Instructions | A | Nevztahuje se | Stránka neobsahuje vstupní pole ani operace vyžadující uživatelské zadání. |
+| 3.3.3 | Error Suggestion | AA | Nevztahuje se | Stránka neprovádí vstupní kontrolu ani neidentifikuje chyby uživatelského zadání. |
+| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | Nevztahuje se | Stránka nemá právní, finanční ani datové operace. |
+| 3.3.7 | Redundant Entry (nové) | A | Nevztahuje se | Stránka neobsahuje vícestupňové formuláře ani opakované zadávání údajů. |
+| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | Nevztahuje se | Stránka neobsahuje přihlášení ani autentizační úlohu. |
 
 ### 4 Robust (robustnost)
 
