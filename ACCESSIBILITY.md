@@ -75,26 +75,26 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 2.1.1 | Keyboard | A | TODO | TODO |
-| 2.1.2 | No Keyboard Trap | A | TODO | TODO |
-| 2.1.4 | Character Key Shortcuts | A | TODO | TODO |
-| 2.2.1 | Timing Adjustable | A | TODO | TODO |
-| 2.2.2 | Pause, Stop, Hide | A | TODO | TODO |
-| 2.3.1 | Three Flashes or Below Threshold | A | TODO | TODO |
-| 2.4.1 | Bypass Blocks | A | TODO | TODO |
-| 2.4.2 | Page Titled | A | TODO | TODO |
-| 2.4.3 | Focus Order | A | TODO | TODO |
-| 2.4.4 | Link Purpose (In Context) | A | TODO | TODO |
-| 2.4.5 | Multiple Ways | AA | TODO | TODO |
-| 2.4.6 | Headings and Labels | AA | TODO | TODO |
-| 2.4.7 | Focus Visible | AA | TODO | TODO |
-| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | TODO | TODO |
-| 2.5.1 | Pointer Gestures | A | TODO | TODO |
-| 2.5.2 | Pointer Cancellation | A | TODO | TODO |
-| 2.5.3 | Label in Name | A | TODO | TODO |
-| 2.5.4 | Motion Actuation | A | TODO | TODO |
-| 2.5.7 | Dragging Movements (nové) | AA | TODO | TODO |
-| 2.5.8 | Target Size (Minimum) (nové) | AA | TODO | TODO |
+| 2.1.1 | Keyboard | A | Splněno | Odkazy a skip-link lze ovládat klávesami Tab a Enter; test klávesnicí prošel. |
+| 2.1.2 | No Keyboard Trap | A | Splněno | Stránka nemá vlastní widgety ani modální prvky; fokus lze kdykoli přesunout. |
+| 2.1.4 | Character Key Shortcuts | A | Nevztahuje se | Stránka nepoužívá zkratky aktivované jednotlivými znaky. |
+| 2.2.1 | Timing Adjustable | A | Nevztahuje se | Stránka nemá časovače ani časově omezené úlohy. |
+| 2.2.2 | Pause, Stop, Hide | A | Nevztahuje se | Stránka nemá blikající, pohybující se ani automaticky skryvaný obsah. |
+| 2.3.1 | Three Flashes or Below Threshold | A | Splněno | Stránka neobsahuje blikající ani výrazné změny světla. |
+| 2.4.1 | Bypass Blocks | A | Splněno | Skip-link umožňuje přejít přímo na `main` s obsahem. |
+| 2.4.2 | Page Titled | A | Splněno | Dokument má popisný `<title>Vít Frolík – osobní stránka</title>`. |
+| 2.4.3 | Focus Order | A | Splněno | Pořadí zaměření sleduje vizuální pořadí: skip-link, navigace, odkaz e-mail. |
+| 2.4.4 | Link Purpose (In Context) | A | Splněno | Texty a popisky všech odkazů jasně určují cílovou sekci nebo akci. |
+| 2.4.5 | Multiple Ways | AA | Splněno | Obsah lze najít přes hlavní navigaci i přímo přes nadpisy a kotvy sekcí. |
+| 2.4.6 | Headings and Labels | AA | Splněno | Sekce mají srozumitelné nadpisy a navigační odkazy odpovídají jejich cílům. |
+| 2.4.7 | Focus Visible | AA | Splněno | Odkazy mají výrazný obrys při `:focus-visible`; skip-link se po zaměření zobrazí. |
+| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | Splněno | Zaměření není zakryté pevnou ani lepicí vrstvou; obrys je zřetelný. |
+| 2.5.1 | Pointer Gestures | A | Nevztahuje se | Stránka nepoužívá vícedotykové ani složité pohybové gesta. |
+| 2.5.2 | Pointer Cancellation | A | Splněno | Akce odkazů se spouští jejich standardním kliknutím; není potřeba gesto typu stisk a táhnutí. |
+| 2.5.3 | Label in Name | A | Nevztahuje se | Stránka nemá ovládací prvky s názvem a popiskem odděleným od viditelného textu. |
+| 2.5.4 | Motion Actuation | A | Nevztahuje se | Stránka nepoužívá pohyb zařízení ani gestu aktivované pohybem. |
+| 2.5.7 | Dragging Movements (nové) | AA | Nevztahuje se | Stránka neobsahuje funkce vyžadující tažení. |
+| 2.5.8 | Target Size (Minimum) (nové) | AA | Splněno | Odkazy mají odsazení `8px 12px` a dostatečné mezery; výjimečně malé cíle stránka nemá. |
 
 ### 3 Understandable (srozumitelnost)
 
