@@ -5,7 +5,7 @@
   --bg-surface: rgb(235, 235, 235);
   --bg-card: rgb(250, 250, 250);
   --bg-table: rgb(199, 199, 199);
-  --text-color: rgb(24, 24, 24);
+  --text-color: rgb(20, 20, 20);
   --bg-footer: rgb(245, 130, 32);
 }
 
@@ -252,14 +252,14 @@ footer {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg-header: rgb(214, 108, 20);
+    --bg-header: rgb(185, 93, 14);
     --bg-atribut-skipl: rgb(140, 62, 4);
     --bg-border: rgb(255 255 255 / 15%);
     --bg-surface: rgb(32, 32, 32);
     --bg-card: rgb(48 48 48 / 75%);
     --bg-table: rgb(68, 68, 68);
-    --text-color: rgb(235, 235, 235);
-    --bg-footer: rgb(214, 108, 20);
+    --text-color: rgb(255, 255, 255);
+    --bg-footer: rgb(185, 93, 14);
   }
 }
 
