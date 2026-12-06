@@ -118,5 +118,5 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 4.1.2 | Name, Role, Value | A | TODO | TODO |
-| 4.1.3 | Status Messages | AA | TODO | TODO |
+| 4.1.2 | Name, Role, Value | A | Splněno | Native prvky `nav`, `main`, `section`, `table`, odkazy a obrázky mají správný název a význam; vlastní ovládací prvky stránky chybí. |
+| 4.1.3 | Status Messages | AA | Nevztahuje se | Stránka neaktualizuje stav dynamicky a nevytváří stavové zprávy. |
