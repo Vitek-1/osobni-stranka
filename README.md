@@ -26,3 +26,4 @@ Celý projekt lze stáhnout jako ZIP: [Stáhnout osobní stránku](https://githu
 | `prefers-reduced-motion: reduce` | Vypne pohyb karet a přechody. |
 | `prefers-reduced-transparency: reduce` | Odstraní rozostření a použije plné barvy karet. |
 | `forced-colors: active` | Použije systémové barvy a zvýrazní zaměření klávesnicí. |
+| `min-width: 40em / 60em / 80em` | Přizpůsobí rozvržení šířce obrazovky: změní navigaci, počet sloupců projektů a odsazení obsahu. |
